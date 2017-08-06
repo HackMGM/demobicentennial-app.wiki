@@ -1,0 +1,1 @@
+Useful reference on how to get Visual Studio for Mac to build: https://developer.xamarin.com/guides/ios/getting_started/installation/device_provisioning/free-provisioning/
